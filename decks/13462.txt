@@ -1,0 +1,50 @@
+German National Championship 2026
+Herne, Germany
+November 28th 2026
+3R+F
+44 players
+Marius Iscru
+https://archon.vekn.net/t/13462
+
+-- 3GW10.5 + 1.5vp in final
+
+Deck Name: Monsieur Patate
+
+Crypt (12 cards)
+----------------
+4x Matasuntha                     10  ANI AUS CEL FOR PRO  Gangrel:5
+2x André the Manipulator           6  FOR PRO              Gangrel:5
+1x Andre LeRoux                    3  aus                  Toreador:5
+1x T.J.                            3  cel for              Gangrel:4
+4x Anarch Convert                  1  -none-               Caitiff:any
+
+Library (90 cards)
+Master (12)
+1x Carver's Meat Packing and Storage
+2x Dreams of the Sphinx
+2x Fame
+1x Secure Haven
+1x Tension in the Ranks
+5x Villein
+Action (19)
+2x Ambush
+2x Big Game
+2x Bum's Rush
+3x Deep Song
+2x Fleetness
+2x Harass
+2x Nose of the Hound
+1x Rewilding
+3x Taunt the Caged Beast
+Action Modifier (14)
+3x Forced March
+8x Freak Drive
+3x Instantaneous Transformation
+Combat (45)
+2x Claws of the Dead
+14x Diversion
+3x Drawing Out the Beast
+11x Psyche!
+6x Pursuit
+7x Taste of Vitae
+2x Unflinching Persistence

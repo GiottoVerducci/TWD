@@ -1,0 +1,41 @@
+Last Cup Of Sorrow
+Santiago, Chile
+November 28th 2026
+2R+F
+12 players
+Ignacio Mir
+https://archon.vekn.net/t/13677
+
+-- 1GW5 + 3vp in final
+
+Deck Name: BR Brujah
+
+Crypt (12 cards)
+----------------
+4x Dónal O'Connor (G6)             8  CEL DOM POT          Brujah:6
+4x Mel, a Guerreira Vibrante       7  CEL DOM POT PRE      Brujah:6
+4x Rey, o Mentor                   6  CEL POT              Brujah:6
+
+Library (90 cards)
+Master (18)
+1x Academia de Campeões, São Paulo
+5x Brujah Debate
+1x Giant's Blood
+1x New Carthage
+1x Papillon
+1x Porto de Santos
+1x Powerbase: Montreal
+2x Rebel
+1x The Rack
+4x Villein
+Action (4)
+4x Judgment: Camarilla Segregation
+Reaction (46)
+10x Deflection
+6x On the Qui Vive
+10x Redirection
+20x Second Tradition: Domain
+Combat (22)
+2x Flash
+12x Meia Lua
+8x Taste of Vitae

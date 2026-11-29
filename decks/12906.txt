@@ -1,0 +1,62 @@
+Fortaleza MD6
+Fortaleza, Brazil
+November 29th 2026
+2R+F
+11 players
+Mirko Oliveira
+https://archon.vekn.net/t/12906
+
+-- 1GW4 + 2.5vp in final
+
+Deck Name: A tribute to Gabriel Ron, Night at the Museum
+
+Crypt (12 cards)
+----------------
+1x Arika                          11  aus cel DOM FOR OBF PRE Ventrue:2
+1x Stanislava                     11  ANI CEL DOM FOR PRO  Gangrel:2
+1x Sutekh, The Dark God           11  cel pot NEC OBF PRE SER Ministry:2
+1x Anneke                         10  dom AUS CEL PRE      Toreador:1
+1x Goratrix                       10  vic ANI AUS DOM THA  Tremere antitribu:2
+1x Samat Ramal-Ra, Archon          6  pre ser tha OBF      Ministry:2
+1x Count Ormonde                   5  dom pre ser OBF      Ministry:2
+1x Sir Marriot D'Urban             5  aus obf ser PRE      Ministry:2
+1x Hadrian Garrick                 4  obf pre              Ministry:2
+1x Nepata                          4  obf pre ser          Ministry:2
+1x Celine Chevalier                3  obf ser              Ministry:2
+1x Lalitha                         2  ser                  Ministry:2
+
+Library (60 cards)
+Master (25)
+2x Archon Investigation
+9x Ashur Tablets
+1x Creepshow Casino
+1x Direct Intervention
+3x Effective Management
+1x Fame
+2x In Memory of the Two Lands
+2x Liquidation
+1x Opium Den
+1x Pentex™ Subversion
+2x The Parthenon
+Action (13)
+13x Spell of Life
+Ally (5)
+1x Akhenaten, The Sun Pharaoh
+1x Carlton Van Wyk
+1x Nephren-Ka
+1x Saatet-ta
+1x Tutu the Doubly Evil One
+Action Modifier (13)
+2x Cloak the Gathering
+2x Faceless Night
+4x Forgotten Labyrinth
+1x Form of the Serpent
+2x Lost in Crowds
+2x Spying Mission
+Reaction (1)
+1x Delaying Tactics
+Combat (1)
+1x Trap
+Event (2)
+1x Narrow Minds
+1x The Unmasking

@@ -1,0 +1,63 @@
+Campeonato Amazonense - 2026
+Manaus, Brazil
+November 22nd 2026
+3R+F
+16 players
+Jorge "São Jorge" Garcia
+https://archon.vekn.net/t/C2F079
+
+-- 1GW5 + 1.5vp in final
+
+Deck Name: Brute Council
+
+Crypt (12 cards)
+----------------
+3x Armin Brenner                  10  ani obf CEL FOR POT PRE Brujah antitribu:4
+2x Bela Kardoza                   10  ani dom CEL POT PRE VIC Brujah antitribu:4
+2x Dark Selina                     9  dom for CEL POT PRE  Brujah antitribu:5
+2x De Sade                         9  AUS DOM FOR PRE      Ventrue antitribu:5
+1x Hektor                          9  for CEL POT PRE QUI  Brujah antitribu:4
+2x Shawnda Dorrit                  6  obt pot pre CEL      Brujah antitribu:4
+
+Library (90 cards)
+Master (17)
+1x Black Forest Base
+1x Creepshow Casino
+1x Giant's Blood
+1x Information Highway
+1x Monastery of Shadows
+1x Privileged Position
+1x Regent
+1x Secure Haven
+4x Unholy Sacrament
+5x Villein
+Action (7)
+6x Enchant Kindred
+1x Under Siege
+Ally (1)
+1x Carlton Van Wyk
+Equipment (1)
+1x Heart of Nizchetus
+Political Action (15)
+1x Ancilla Empowerment
+5x Cold War
+1x Empires Fall
+6x Kine Resources Contested
+1x Political Stranglehold
+1x War of Ages
+Action Modifier (31)
+3x Absolute Tyranny
+3x Dominant Personality
+2x Forced March
+5x Freak Drive
+3x Magnetic Authority
+2x Perfect Paragon
+2x Private Audience
+3x Relentlessness
+2x Unexpected Coalition
+3x Unthinkable Humiliation
+3x Voter Captivation
+Reaction (10)
+10x Deflection
+Combat (8)
+8x Majesty

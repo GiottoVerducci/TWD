@@ -1,0 +1,58 @@
+DANSE MACABRE IV - First Danse
+Beaumont (Texas), United States
+December 2nd 2026
+2R+F
+13 players
+Darby Keeney
+https://archon.vekn.net/t/13428
+
+-- 0GW1.5 + 4vp in final
+
+Deck Name: PLAY Hold My Beer
+
+[2026-12-02] Rev 5.
+
+Migrating back to more Nosfertu as the crypt just keeps getting better.  Gathii is eventually on his way out, his special is unreliable until the first Ashur set fires.  Library now adds Aranthebes since Emboldened Councilor also provides a touch of intercept, and reduces stealth modifiers compared against the last version.  Probably could have 1 more Aid from Bats.
+
+Basic play remains the same: minimize pool expenditures, get vampires, Villein for 5, play combat and hope to Taste to a stable blood level.  Then play turns situationally and use the (still-broken) Tablets once-twice to suit table state.
+
+Crypt (12 cards)
+----------------
+1x Nikolaus Vermeulen (G6)         7  for obf ANI POT      Nosferatu:6
+1x O Encourado                     7  for ANI OBF POT      Nosferatu:7
+1x Berenguela, The Vicious         6  ANI OBF POT          Nosferatu:6
+2x Larissa Moreira                 6  pot ANI OBF          Nosferatu:6
+2x Lenny Burkhead                  6  obf pot pre ANI      Nosferatu:6
+2x The Dowager                     6  aus pot ANI OBF      Nosferatu:6
+1x Gathii                          5  obf ANI PRE          Ravnos:7
+1x Gianni D'Angelo                 5  dom obf pot ANI      Nosferatu:7
+1x Horace Radcliffe                5  obf ANI POT          Nosferatu:6
+
+Library (79 cards)
+Master (18)
+6x Ashur Tablets
+1x Bleeding the Vine
+1x Direct Intervention
+1x Giant's Blood
+1x The Art Hole, New York
+1x The Labyrinth
+7x Villein
+Action (12)
+1x Aranthebes, The Immortal
+11x Deep Song
+Ally (1)
+1x Carlton Van Wyk
+Action Modifier (9)
+2x Faceless Night
+2x Lost in Crowds
+5x Swallowed by the Night
+Reaction (11)
+4x Emboldened Councilor
+2x On the Qui Vive
+5x Protected District
+Combat (28)
+11x Aid from Bats
+1x Canine Horde
+8x Carrion Crows
+5x Taste of Vitae
+3x Terror Frenzy

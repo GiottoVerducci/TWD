@@ -21,48 +21,56 @@ I was suprised how good the stealth was and I almost flet like I was playing my 
 The combat cards was mainly for surviving combat and adding bleedpower. But luckily my combat power was highly overestimated by most players during the tournament. I didn't think I would get to use Camarilla's Iron Fist but it gave me alot of VPs and forward momentum.
 Shoutout to Randy for great advise on both deck and playstyle.
 
-Crypt (12 cards)
-----------------
-4x Kalinda (G6)                    6  tha CEL OBF          Banu Haqim:6
-1x Khadija Al-Kindi                6  CEL OBF THA          Banu Haqim:6
-2x Samira                          5  cel pre tha OBF      Banu Haqim:7
-1x Warmaksan                       5  cel obf THA          Banu Haqim:6
-1x Wise Frog                       5  aus cel qui OBF      Banu Haqim:6
-1x Arjun Shah                      4  obf THA              Banu Haqim:6
-1x Greg Mazouni                    4  cel obf tha          Banu Haqim:6
-1x Adisa                           3  cel obf              Banu Haqim:6
+Crypt (12 cards, min=16, max=24, avg=5.08)
+------------------------------------------
+4x Kalinda           6  CEL OBF tha      primogen  Assamite:6
+2x Samira            5  OBF cel pre tha  primogen  Banu Haqim:7
+1x Khadija Al-Kindi  6  CEL OBF THA      primogen  Assamite:6
+1x Warmaksan         5  THA cel obf      prince    Assamite:6
+1x Wise Frog         5  OBF aus cel qui            Assamite:6
+1x Arjun Shah        4  THA obf                    Assamite:6
+1x Greg Mazouni      4  cel obf tha                Assamite:6
+1x Adisa             3  cel obf                    Assamite:6
 
 Library (90 cards)
-Master (22)
+Master (22; 6 trifle)
 1x Alamut
+1x Art Hole, New York, The
 6x Ashur Tablets
 1x Direct Intervention
 5x Haqim's Law: Retribution
-1x The Art Hole, New York
-1x The Khabar: Community
-1x The Parthenon
+1x Khabar: Community, The
+1x Parthenon, The
 4x Villein
 1x Wash
 1x Wider View
+
 Action (4)
 1x Khabar: Glory
 3x Web of Knives Recruit
+
 Equipment (2)
 2x Heart of Nizchetus
+
 Political Action (2)
 2x Camarilla's Iron Fist
-Action Modifier (24)
+
+Action Modifier (8)
 2x Elder Impersonation
 2x Faceless Night
-2x Hide the Mind
 3x Lost in Crowds
-3x Resist Earth's Grasp
 1x Spying Mission
+
+Action Modifier/Combat (16)
+2x Hide the Mind
+3x Resist Earth's Grasp
 11x Swallowed by the Night
+
 Reaction (14)
 3x Confusion of the Eye
 3x Emboldened Councilor
 8x Protected District
+
 Combat (21)
 2x Flash
 2x Focus the Blood
@@ -77,5 +85,6 @@ Combat (21)
 1x Torrent
 1x Weather Control
 3x Weighted Walking Stick
+
 Event (1)
 1x Narrow Minds

@@ -10,29 +10,33 @@ https://archon.vekn.net/t/13672
 
 Deck Name: Tizima museu
 
-Crypt (12 cards)
-----------------
-3x Adrino Manauara                 8  pot ANI DOM PRO      Tzimisce:6
-1x Máddji, Mistress of Szlachtas   7  for ANI DOM PRO      Tzimisce:6
-2x Saankaláxt                      7  aus ANI DOM PRO      Tzimisce:6
-3x Ángel Guerrero                  7  ANI DOM PRO          Tzimisce:6
-1x Branimira                       6  dom pre pro ANI      Tzimisce:6
-2x Clara Hjortshøj                 5  ani aus dom PRO      Tzimisce:6
+Crypt (12 cards, min=23, max=31, avg=6.83)
+------------------------------------------
+3x Adrino Manauara                8  ANI DOM PRO pot  baron  Tzimisce:6
+3x Ángel Guerrero                 7  ANI DOM PRO      baron  Tzimisce:6
+2x Saankaláxt                     7  ANI DOM PRO aus         Tzimisce:6
+2x Clara Hjortshøj                5  PRO ani aus dom         Tzimisce:6
+1x Máddji, Mistress of Szlachtas  7  ANI DOM PRO for         Tzimisce:6
+1x Branimira                      6  ANI dom pre pro  baron  Tzimisce:6
 
 Library (90 cards)
-Master (12)
+Master (12; 3 trifle)
+5x British Museum, London, The
 1x Carfax Abbey
 1x Direct Intervention
 1x Giant's Blood
-1x Pentex™ Subversion
-5x The British Museum, London
+1x Pentex(TM) Subversion
 3x Villein
-Action (18)
+
+Action (16)
 6x Deep Song
 8x Govern the Unaligned
-2x Monstrous Form
 1x Open War
 1x Tier of Souls
+
+Action/Combat (2)
+2x Monstrous Form
+
 Equipment (13)
 2x Blood Tears of Kephran
 2x Cooler
@@ -40,15 +44,20 @@ Equipment (13)
 1x Heart of Nizchetus
 6x Living Manse
 1x Palatial Estate
-Action Modifier (5)
+
+Action Modifier (2)
 2x Conditioning
+
+Action Modifier/Combat (3)
 3x Obedient Flesh
+
 Reaction (16)
 2x Bait and Switch
 2x Deep Ecology
 6x Deflection
 2x On the Qui Vive
 4x One With the Land
+
 Combat (25)
 6x Bear's Skin
 4x Carrion Crows
@@ -56,5 +65,6 @@ Combat (25)
 5x Form of the Wolf
 4x Sculpt the Flesh
 4x Taste of Vitae
+
 Event (1)
 1x NRA PAC

@@ -10,13 +10,13 @@ https://archon.vekn.net/t/12899
 
 Deck Name: VINLAND SAGA
 
-Crypt (12 cards)
-----------------
-3x Brunhilde                       8  pre ANI FOR PRO      Gangrel:3
-9x Valkyrie                        4  for pre pro          Gangrel:3
+Crypt (12 cards, min=16, max=28, avg=5)
+---------------------------------------
+9x Valkyrie   4  for pre pro      Gangrel:3
+3x Brunhilde  8  ANI FOR PRO pre  Gangrel:3
 
 Library (75 cards)
-Master (28)
+Master (28; 9 trifle)
 1x Archon Investigation
 9x Ashur Tablets
 1x Backways
@@ -24,23 +24,30 @@ Master (28)
 1x Frontal Assault
 1x Gangrel Revel
 2x Information Highway
-2x The Parthenon
+2x Parthenon, The
 8x Villein
 1x Wider View
+
 Action (12)
 1x Aranthebes, The Immortal
 2x Rewilding
 9x Thing
+
 Ally (1)
 1x Double Deuce
-Action Modifier (18)
+
+Action Modifier (15)
 7x Enchanting Gaze
-3x Form of the Bat
 3x Freak Drive
 5x Revelation of the Serpent
+
+Action Modifier/Reaction (3)
+3x Form of the Bat
+
 Reaction (11)
 4x Bait and Switch
 2x Delaying Tactics
 5x Eyes of the Wild
+
 Combat (5)
 5x Earth Meld

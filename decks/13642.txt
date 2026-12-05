@@ -1,0 +1,62 @@
+Liga GL/PT 26/27 - Oh no! Another Bloody Xmas!
+Almada, Portugal
+December 5th 2026
+3R+F
+23 players
+Sérgio Louçã Martins
+https://archon.vekn.net/t/13642
+
+-- 2GW9 + 3vp in final
+
+Deck Name: Unconsigned tax
+
+Based off of action value discussion with Karl Schaefer and the opportunity cost reduction of OBL. Single minions swinging for 7 damage with free cycling stealth is amazing.
+
+Crypt (12 cards)
+----------------
+1x Gnaeus Aemilius Augustinus      9  tha DOM OBL POT PRO  Lasombra:6
+2x Dafina Hanganu                  8  for DOM OBL POT      Lasombra:6
+3x Yewon Ong                       8  for DOM OBL POT      Lasombra:6
+2x María del Toro                  7  DOM OBL POT          Lasombra:6
+1x Rinaldo Albizzi                 7  pre DOM OBL POT      Lasombra:6
+2x Kamaluddin                      6  for pot DOM OBL      Lasombra:6
+1x Julia Sowinski                  5  obl pot DOM          Lasombra:6
+
+Library (73 cards)
+Master (16)
+1x Bleeding the Vine
+2x Cavalier
+1x Convento da Penha, Vila Velha
+1x Elysian Fields
+1x Elysium: The Palace of Versailles
+1x Giant's Blood
+1x Papillon
+1x Power Structure
+1x St. Patrick's Cathedral, New York
+1x Vessel
+4x Villein
+1x Wider View
+Action (8)
+7x Govern the Unaligned
+1x Shroud of Decay
+Equipment (3)
+1x Heart of Nizchetus
+1x The Sargon Fragment
+1x Zaire River Ferry
+Political Action (15)
+5x Camarilla's Iron Fist
+4x Kine Resources Contested
+1x Lasombra Justicar
+5x Parity Shift
+Action Modifier (23)
+4x Amici Noctis
+2x Murmur of the False Will
+3x Ominous Chorus
+6x Shadow Cloak
+3x Stygian Shroud
+5x Where the Veil Thins
+Reaction (5)
+4x Deflection
+1x Redirection
+Combat (3)
+3x Pass Through Shadow

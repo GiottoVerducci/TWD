@@ -1,0 +1,54 @@
+Mikołajkowy Warsaw Station #3
+Warsaw, Poland
+December 5th 2026
+3R+F
+18 players
+Jakub Baranowski
+https://archon.vekn.net/t/13570
+
+-- 2GW8 + 1.5vp in final
+
+Deck Name: New deck
+
+Crypt (12 cards)
+----------------
+4x Mary Anne Blaire               10  ani pot AUS DOM FOR PRE Ventrue:5
+3x Dmitra Ilyanova                 9  obf CEL FOR POT PRE  Brujah:5
+1x Alexa Draper                    8  for pot DOM PRE      Ventrue:6
+1x Lodin (Olaf Holte)              8  aus pro DOM FOR PRE  Ventrue:5
+1x Alice Chen                      7  dom obf FOR PRE      Ventrue:6
+1x Sybren van Oosten               7  dom tha FOR PRE      Ventrue:6
+1x Victor Donaldson                6  for pre DOM          Ventrue:5
+
+Library (89 cards)
+Master (16)
+2x Camarilla Conclave
+1x Creepshow Casino
+1x Direct Intervention
+4x Information Highway
+1x Monastery of Shadows
+1x Ventrue Headquarters
+6x Villein
+Action (10)
+2x Enchant Kindred
+6x Govern the Unaligned
+2x Scouting Mission
+Political Action (16)
+1x Anarchist Uprising
+1x Ancilla Empowerment
+2x Camarilla's Iron Fist
+8x Kine Resources Contested
+3x Parity Shift
+1x Reins of Power
+Action Modifier (24)
+8x Freak Drive
+3x Perfect Paragon
+4x Seduction
+3x The Kiss of Ra
+6x Voter Captivation
+Reaction (12)
+7x Deflection
+5x Second Tradition: Domain
+Combat (11)
+8x Majesty
+3x Rolling with the Punches

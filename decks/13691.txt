@@ -1,0 +1,51 @@
+CHURRASCARTA
+São Paulo, Brazil
+December 6th 2026
+2R+F
+26 players
+Roberto Mautone Junior
+https://archon.vekn.net/t/13691
+
+-- 2GW7 + 2vp in final
+
+Deck Name: Lapada Strikes Again 
+
+Crypt (12 cards)
+----------------
+1x Aríete                          8  ANI CEL PRO THA      Tzimisce:6
+3x Crossbreaker                    8  ANI OBF POT THA      Nosferatu:6
+2x Algirdas, The Solar Prophet     7  pot ANI CEL THA      Banu Haqim:6
+1x Anousha, The Maniac             7  dom ANI PRO THA      Tzimisce:6
+1x Caçador de Raposas              7  ANI OBF THA          Banu Haqim:7
+2x Kalyani, Agent of Doom          7  obf pot ANI CEL THA  Banu Haqim:6
+1x Przemysław, War Beast           6  cel tha ANI PRO      Tzimisce:6
+1x Grażyna "Butcher" Olesińska     5  pro ANI THA          Tzimisce:6
+
+Library (90 cards)
+Master (15)
+1x Depravity
+1x Fame
+2x Monster
+1x Tension in the Ranks
+5x Unholy Sacrament
+4x Villein
+1x Yawp Court
+Action (16)
+4x Abuse of Power
+2x Augury of Doom
+4x Deep Song
+4x Pillars Fall
+2x Under Siege
+Reaction (14)
+7x Sense the Savage Way
+7x Sentry Signal
+Combat (44)
+5x Carrion Crows
+3x Dance with the Devil
+8x Hunting the Quarry
+9x Rage of Apedemak
+6x Soulgrinder
+6x Taste of Vitae
+7x Wall of Filth
+Event (1)
+1x Dragonbound

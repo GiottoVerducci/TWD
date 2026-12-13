@@ -1,0 +1,62 @@
+Cearense 2026 – GP Brasil
+Fortaleza, Brazil
+December 13th 2026
+3R+F
+34 players
+Isaac Abel
+https://archon.vekn.net/t/13332
+
+-- 1GW6 + 3vp in final
+
+Deck Name: The Cappuchin Toolbox
+
+Crypt (12 cards)
+----------------
+5x The Capuchin                   11  AUS DOM FOR NEC THA THN Harbinger of Skulls:5
+1x Gabrielle di Righetti          10  obf pot ANI AUS DOM THA Tremere:5
+1x Karl Schrekt                   10  AUS DOM FOR PRE THA  Tremere:6
+3x Gerald Windham                  9  AUS DOM FOR THA      Tremere:5
+2x Abraham Mellon                  8  for tha AUS DOM OBF  Malkavian:6
+
+Library (90 cards)
+Master (17)
+1x Direct Intervention
+2x Dreams of the Sphinx
+1x Elder Library
+1x Giant's Blood
+1x Jake Washington
+1x Maabara
+1x Monastery of Shadows
+1x Powerbase: Montreal
+1x The Erciyes Fragments
+1x The Rack
+5x Villein
+1x Wider View
+Action (10)
+10x Govern the Unaligned
+Ally (1)
+1x Ponticulus
+Equipment (3)
+1x Bowl of Convergence
+1x Erebus Mask
+1x Heart of Nizchetus
+Action Modifier (23)
+4x Bonding
+2x Crocodile's Tongue
+1x Enkil Cog
+4x Freak Drive
+4x Mirror Walk
+2x Murmur of the False Will
+1x Seduction
+5x Under My Skin
+Reaction (26)
+4x Deflection
+2x Eagle's Sight
+9x Eyes of Argus
+2x My Enemy's Enemy
+5x Obedience
+2x On the Qui Vive
+2x Telepathic Misdirection
+Combat (10)
+4x Theft of Vitae
+6x Unflinching Persistence

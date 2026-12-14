@@ -1,0 +1,50 @@
+Legendary Vampire
+Newark (OH), USA
+December 13th 2026
+2R+F
+18 players
+Erik Albenze
+https://archon.vekn.net/t/13730
+
+-- 1GW3 + 2.5vp in final
+
+Deck Name: Hecata bleed
+
+Crypt (12 cards)
+----------------
+2x Marchesa Liliana                9  dom ANI AUS FOR OBL  Hecata:6
+1x Huldu, The Desecrator           8  obf tha AUS FOR OBL  Hecata:6
+2x Mora, the Death Seer            7  ani AUS FOR OBL      Hecata:6
+1x Aitana, The Unholy              6  for tha AUS OBL      Hecata:6
+1x Lenelle, Mambo of Birmingham    6  aus FOR OBL          Hecata:6
+1x Monica Giovanni                 6  AUS FOR OBL          Hecata:6
+2x Gebeyehu Abdu                   5  for AUS OBL          Hecata:6
+2x Alek König                      3  OBL                  Hecata:6
+
+Library (90 cards)
+Master (13)
+3x Blood Doll
+1x Cappadocian Crypt
+2x Family Gathering
+3x Perfectionist
+1x Powerbase: Munich
+3x Villein
+Action (12)
+12x Shroud of Decay
+Ally (12)
+10x Aggressive Corpse
+2x Carlton Van Wyk
+Action Modifier (21)
+5x Shadow Cast
+5x Shadow Cloak
+6x Stygian Shroud
+5x Where the Veil Thins
+Reaction (17)
+3x Delaying Tactics
+7x Shadow Sentinel
+7x Telepathic Misdirection
+Combat (13)
+6x Pass Through Shadow
+7x Target Vitals
+Event (2)
+2x The Unmasking

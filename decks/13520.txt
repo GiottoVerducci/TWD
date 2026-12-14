@@ -1,0 +1,62 @@
+Ritual Challenge
+San Diego (CA), USA
+December 13th 2026
+2R+F
+12 players
+Jason Ketcham
+https://archon.vekn.net/t/13520
+
+-- 1GW3 + 3vp in final
+
+Deck Name: Cleaning Clocks
+
+Crypt (12 cards)
+----------------
+1x Abderrahim, Death's Hand        9  tha AUS DOM OBL POT  Lasombra:6
+1x Gnaeus Aemilius Augustinus      9  tha DOM OBL POT PRO  Lasombra:6
+5x Dafina Hanganu                  8  for DOM OBL POT      Lasombra:6
+1x Egidia Arrú                     8  pro DOM OBL POT      Lasombra:6
+1x Yewon Ong                       8  for DOM OBL POT      Lasombra:6
+1x María del Toro                  7  DOM OBL POT          Lasombra:6
+1x Rinaldo Albizzi                 7  pre DOM OBL POT      Lasombra:6
+1x Aintzane Arriaga                6  DOM OBL POT          Lasombra:6
+
+Library (90 cards)
+Master (18)
+3x Dead Pool
+1x Depravity
+1x Dreams of the Sphinx
+2x Fame
+1x Giant's Blood
+1x Haven Uncovered
+1x Monster
+1x Papillon
+1x Tension in the Ranks
+1x The Barrens
+4x Villein
+1x Vox Domini
+Action (11)
+3x Govern the Unaligned
+8x Umbrous Clutch
+Political Action (2)
+1x Anarchist Uprising
+1x Ancilla Empowerment
+Action Modifier (2)
+2x Murmur of the False Will
+Reaction (12)
+2x Deflection
+1x On the Qui Vive
+2x Redirection
+6x Second Tradition: Domain
+1x Shadow Sentinel
+Combat (45)
+3x Arms of Ahriman
+3x Disarm
+9x Immortal Grapple
+2x Roundhouse
+9x Shadow Shift
+3x Superior Mettle
+2x Target Vitals
+6x Taste of Vitae
+2x Thrown Sewer Lid
+6x Torn Signpost

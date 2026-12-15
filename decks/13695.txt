@@ -1,0 +1,70 @@
+Diversion, VtES em CG
+Rio de Janeiro, Brazil
+November 8th 2026
+2R+F
+19 players
+Felipe de Carvalho Gonçalves
+https://archon.vekn.net/t/13695
+
+-- 1GW4.5 + 4vp in final
+
+Deck Name: Bad Girl
+
+Crypt (12 cards)
+----------------
+5x Matasuntha                     10  ANI AUS CEL FOR PRO  Gangrel:5
+1x Kamile Paukstys                 5  ani for PRO          Gangrel:6
+1x Mickey Wheeler                  5  ani cel for pro      Gangrel:6
+1x Hanna Nokelainen                4  ani for pro          Gangrel:6
+1x Joaquín de Cádiz                3  for pro              Gangrel:6
+3x Anarch Convert                  1  -none-               Caitiff:any
+
+Library (90 cards)
+Master (18)
+1x Carver's Meat Packing and Storage
+1x Direct Intervention
+1x Dreams of the Sphinx
+1x Ecoterrorists
+1x Fame
+1x Giant's Blood
+1x Secure Haven
+1x Tension in the Ranks
+1x The Anarch Free Press
+1x The Marrakesh Codex
+1x The Path of Lilith
+4x Vessel
+2x Wider View
+1x Zoo Hunting Ground
+Action (13)
+1x Army of Rats
+8x Deep Song
+2x Taunt the Caged Beast
+2x Tier of Souls
+Ally (1)
+1x Mylan Horseed
+Equipment (3)
+1x Flak Jacket
+1x Heart of Nizchetus
+1x Palatial Estate
+Retainer (2)
+2x Dog Pack
+Action Modifier (14)
+4x Forced March
+7x Freak Drive
+3x Instantaneous Transformation
+Reaction (10)
+7x Deep Ecology
+3x Eyes of the Wild
+Combat (29)
+2x Blur
+4x Carrion Crows
+2x Claws of the Dead
+2x Drawing Out the Beast
+2x Earth Meld
+3x Flash
+2x Form of Mist
+3x Pursuit
+3x Rolling with the Punches
+2x Taste of Vitae
+2x Telepathic Tracking
+2x Undead Persistence

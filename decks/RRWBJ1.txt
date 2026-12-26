@@ -1,0 +1,68 @@
+Torneo VTES - Edición navideña
+Zaragoza, Spain
+December 26th 2026
+2R+F
+13 players
+Fernando Círez
+https://archon.vekn.net/t/RRWBJ1
+
+-- 2GW5.5 + 0.5vp in final
+
+Deck Name: Nosferatu votes G6-G7
+
+Crypt (12 cards)
+----------------
+4x Molly MacDonald                10  ANI OBF POT PRO      Nosferatu:7
+2x Luana do Lago                   7  pot ANI OBF          Nosferatu:7
+1x Nikolaus Vermeulen (G6)         7  for obf ANI POT      Nosferatu:6
+1x O Encourado                     7  for ANI OBF POT      Nosferatu:7
+1x Belinde                         6  ani aus pot OBF      Nosferatu:6
+1x Larissa Moreira                 6  pot ANI OBF          Nosferatu:6
+1x Lenny Burkhead                  6  obf pot pre ANI      Nosferatu:6
+1x The Dowager                     6  aus pot ANI OBF      Nosferatu:6
+
+Library (84 cards)
+Master (19)
+1x Camarilla Conclave
+1x Double Spiral Corporation
+3x Dreams of the Sphinx
+1x Giant's Blood
+1x Information Highway
+1x Powerbase: Montreal
+1x Slum Hunting Ground
+1x The Art Hole, New York
+1x The Labyrinth
+1x The Rack
+2x Vessel
+3x Villein
+2x Warsaw Station
+Action (8)
+1x Aranthebes, The Immortal
+4x Fourth Tradition: The Accounting
+1x Judgment: Camarilla Segregation
+1x SchreckNET
+1x Tier of Souls
+Political Action (15)
+1x Anarchist Uprising
+1x Ancient Influence
+2x Banishment
+3x Camarilla's Iron Fist
+1x First Tradition: The Masquerade
+2x Information Exchange
+4x Parity Shift
+1x Reins of Power
+Action Modifier (18)
+1x Cloak the Gathering
+1x Closed Session
+4x Deadly Secrets
+1x Elder Impersonation
+1x Enkil Cog
+2x Faceless Night
+4x Forgotten Labyrinth
+4x Lost in Crowds
+Reaction (17)
+4x On the Qui Vive
+5x Protected District
+8x Second Tradition: Domain
+Combat (7)
+7x Aid from Bats

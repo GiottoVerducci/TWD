@@ -1,0 +1,65 @@
+Repaire du Phoenix 07/2026
+Montauban, France
+July 26th 2026
+3R+F
+13 players
+Julien Le Borgne
+https://archon.vekn.net/t/13444
+
+-- 2GW6.5 + 4vp in final
+
+Deck Name: Garou management 
+
+Tournoi labastide le 12 avril
+
+Crypt (12 cards)
+----------------
+1x Massimiliano                    7  pro ANI FOR          Gangrel:6
+2x André the Manipulator           6  FOR PRO              Gangrel:5
+2x Casey Snyder                    6  ani cel for PRO      Gangrel:6
+2x Kuyén                           6  ANI PRO              Gangrel:6
+1x Martina Srnankova               6  ani FOR PRO          Gangrel:6
+1x Kamile Paukstys                 5  ani for PRO          Gangrel:6
+1x Hanna Nokelainen                4  ani for pro          Gangrel:6
+1x Nathan Turner                   4  ani PRO              Gangrel:6
+1x Indira                          3  PRO                  Gangrel:6
+
+Library (90 cards)
+Master (20)
+1x Backways
+1x Club Illusion
+2x Direct Intervention
+1x Dreams of the Sphinx
+1x Ecoterrorists
+4x Effective Management
+1x Garibaldi-Meucci Museum
+1x Powerbase: Montreal
+2x Smiling Jack, The Anarch
+1x The Anarch Free Press
+2x Vessel
+3x Villein
+Action (17)
+2x Army of Rats
+2x Constant Revolution
+1x Rewilding
+12x Thing
+Ally (5)
+1x Double Deuce
+4x Renegade Garou
+Equipment (1)
+1x Heart of Nizchetus
+Retainer (1)
+1x Mr. Winthrop
+Action Modifier (8)
+3x Earth Control
+3x Form of the Bat
+2x Monkey Wrench
+Reaction (22)
+6x Bait and Switch
+5x Deep Ecology
+2x Delaying Tactics
+9x Organized Resistance
+Combat (16)
+2x Claws of the Dead
+10x Earth Meld
+4x Form of Mist
